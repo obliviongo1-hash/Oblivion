@@ -1,0 +1,198 @@
+🚖 OblivionGo – Platforma Completă de Ride-Sharing
+🌐 0️⃣ Pagina Principală
+
+Prezintă informații despre OblivionGo și proiect.
+
+Include butoane vizibile: Înregistrare și Intrare pentru Client și Șofer.
+
+Design modern, minimalist, culori albastru + alb.
+
+Logo 3D Amulet Nazar prezent în header sau splash screen.
+
+Animație Logo: amuletul clipește și urmărește cursorul, apoi se transformă într-un logotip modern OblivionGo 3D cu efect neon.
+
+Sub logo:
+
+„OblivionGo – protecție, inovație și mobilitate pentru toată Moldova 🚖✨”
+
+Buton SUPORT ADMIN vizibil pe pagină – acces securizat la link extern: https://t.me/OblivionUber_bot
+
+Funcție multilingv: Română, Rusă, Engleză
+
+1️⃣ Backend OblivionGo
+
+Node.js + Express + TypeScript.
+
+PostgreSQL (Drizzle ORM) cu migrări și tipizare completă.
+
+Socket.IO pentru funcționalități în timp real (chat și status curse).
+
+JWT pentru autentificare.
+
+Roluri: Admin, Client, Șofer.
+
+Servicii:
+
+Gestionare utilizatori (înregistrare, login, verificare email).
+
+Gestionare curse (cerere, acceptare, finalizare).
+
+Sistem notificări.
+
+Upload documente pentru șoferi (permis, pașaport tehnic).
+
+Endpoint securizat Admin:
+
+Creează cont test șofer (fără acte).
+
+Creează cont șofer complet (cu acte).
+
+Șterge / îngheață / activează șoferi.
+
+Pune șofer online/offline.
+
+Acceptă sau respinge documentele șoferilor.
+
+Acces complet asupra clienților și șoferilor.
+
+Configurare .env (DATABASE_URL, JWT_SECRET, SMTP etc.).
+
+Logging cu Winston.
+
+Documentație API (Swagger/OpenAPI).
+
+2️⃣ Panou Admin (Web)
+
+React + TypeScript.
+
+Admin intră prin login Șofer ascuns:
+
+Username: OBLIVIONTUXMAX!@gmail.com
+
+Parola: Ssirius1223!@
+
+Dashboard Admin:
+
+Statistici: curse active, utilizatori, șoferi online/offline.
+
+Creare cont test sau complet șofer.
+
+Ștergere / înghețare / activare șoferi.
+
+Setare online/offline șoferi.
+
+Acceptare/revocare documente șoferi.
+
+Gestionare completă clienți și șoferi.
+
+Buton SUPORT ADMIN prezent pe toate paginile dashboard.
+
+Funcție multilingv: Română, Rusă, Engleză
+
+3️⃣ Aplicație Client (Web)
+
+React + TypeScript.
+
+Înregistrare prin email (nume, prenume, parolă + confirmare).
+
+Comandă cursă:
+
+Punct plecare + destinație.
+
+Autocompletare adresă (oraș, sat/comună, stradă – toate regiunile din Moldova).
+
+Calcul tarif orientativ: taxă pornire + taxă așteptare + distanță (km * coeficienți dinamici*).
+
+Valută: Leu Moldovenesc (MDL).
+
+Hartă live cu șoferii disponibili (Google Maps / OpenStreetMap).
+
+Vizualizare detalii șofer.
+
+Chat cu șoferul.
+
+Notificări push.
+
+Istoric comenzi + evaluare șofer.
+
+Buton GPS live – afișează adresa curentă a clientului.
+
+Buton SUPORT ADMIN prezent pe toate paginile.
+
+Funcție multilingv: Română, Rusă, Engleză
+
+Logo 3D Amulet Nazar în splash screen/login.
+
+4️⃣ Aplicație Șofer (Web)
+
+React + TypeScript.
+
+Înregistrare obligatorie prin email (nume, prenume, parolă + confirmare).
+
+Upload documente obligatorii:
+
+Permis conducere față/verso.
+
+Pașaport tehnic mașină față/verso.
+
+Dashboard curse (acceptă/respinge comenzi).
+
+Setare online/offline.
+
+Chat cu clientul.
+
+Buton SUPORT ADMIN – acces securizat la link extern: https://t.me/OblivionUber_bot
+
+Admin poate crea cont test sau complet.
+
+Funcție multilingv: Română, Rusă, Engleză
+
+5️⃣ Tarife și Coeficienți
+
+Econom: Pornire 30 MDL | 1 km = 4 MDL | 1 min așteptare = 2 MDL.
+
+Confort: Pornire 45 MDL | 1 km = 5 MDL | 1 min așteptare = 3 MDL.
+
+Confort+: Pornire 60 MDL | 1 km = 5 MDL | 1 min așteptare = 3 MDL.
+
+Coeficienți dinamici ajustabili de Admin.
+
+6️⃣ Logo Amulet Nazar
+
+Stil futurist 3D, modern, minimalist, elegant.
+
+Culori: albastru + turcoaz.
+
+Fundal transparent, pregătit pentru web.
+
+Asociat cu protecție și siguranță.
+
+Animație: clipește, pupila urmărește cursorul, apoi se transformă în logotip modern OblivionGo 3D.
+
+🔧 Cerințe tehnice
+
+Toate proiectele scrise în TypeScript, structuri clare și modulare.
+
+Cod pregătit pentru rulare pe Replit Core (npm install, npm run dev).
+
+Conectare backend ↔ frontend prin API.
+
+Cod curat, comentat, tipizat și scalabil.
+
+Funcționalități complete Admin, Client și Șofer:
+
+Cont test și cont complet șofer.
+
+Buton SUPORT ADMIN prezent pe toate paginile – acces extern: https://t.me/OblivionUber_bot
+
+Înregistrare și Intrare pentru Client și Șofer.
+
+Login Admin ascuns prin cont Șofer.
+
+Ștergere / înghețare / activare șoferi.
+
+Autocompletare adrese Moldova + GPS live.
+
+Calcul tarif dinamic în MDL.
+
+Funcție multilingv: Română, Rusă, Engleză
